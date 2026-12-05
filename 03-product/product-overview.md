@@ -136,7 +136,6 @@ Goal:
 - Business Landing Pages
 - Premium Accounts
 - Business Analytics + Enterprise Dashboard
-- Escrow
 - Partner APIs
 - Business Verification
 
