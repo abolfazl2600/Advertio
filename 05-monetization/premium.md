@@ -11,7 +11,6 @@ Premium Accounts در **Version 3.0 — Business Platform** قرار گرفته�
 Version 3.0 شامل:
 - Premium Accounts
 - Business Analytics + Enterprise Dashboard
-- Escrow
 - Partner APIs
 - Business Verification
 - Landing Pages برای کسب‌وکارها

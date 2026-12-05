@@ -36,7 +36,6 @@ Roadmap نسخه 1.0 روی Marketplace پایه تمرکز دارد و Wallet/M
 ### Future Versions
 - Version 3.0:
   - Premium Accounts
-  - Escrow
   - Business Analytics + Enterprise Dashboard
   - Business Verification
   - Landing Pages برای کسب‌وکارها
@@ -111,9 +110,6 @@ Status: Proposed
 
 Premium Accounts در Version 3.0 آمده‌اند. جزئیات در [Premium](./premium.md).
 
-### Escrow — Future
-Escrow در Version 3.0 ذکر شده و Pricing Policy می‌گوید هزینه آن باید داینامیک و Admin-configurable باشد. Source جزئیات درآمدی یا Fee مشخصی برای Escrow ارائه نمی‌کند.
-
 
 ## Approved Product Decisions — New Revenue Mechanisms
 
@@ -178,7 +174,7 @@ Crawled Listings برای Cold Start هستند و:
 - رایگان منتشر می‌شوند.
 - مشمول Monetization Advertio نیستند.
 - User مستقیماً به Telegram account آگهی‌دهنده Redirect می‌شود.
-- Chat داخلی، Review، Escrow و سایر Featureهای اختصاصی Advertio روی آن‌ها فعال نیست.
+- Chat داخلی، Review و سایر Featureهای اختصاصی Advertio روی آن‌ها فعال نیست.
 
 ## Validated vs Hypothesis
 

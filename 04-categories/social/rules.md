@@ -97,7 +97,6 @@ Advertio V1 does not promise:
 - ticket settlement;
 - event refund;
 - attendance guarantee;
-- escrow.
 
 ## 10. Trust
 

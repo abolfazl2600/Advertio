@@ -68,7 +68,6 @@ V1 does not imply:
 - ticket issuance;
 - attendance guarantee;
 - refund processing;
-- escrow.
 
 ## 5. Admission
 

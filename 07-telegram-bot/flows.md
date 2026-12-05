@@ -183,7 +183,6 @@ Restrictions:
 - No Advertio monetization
 - No internal Chat
 - No Review
-- No Escrow
 
 اگر Advertiser join کند، Crawl خودکار Listingهای جدید او باید متوقف شود.
 
