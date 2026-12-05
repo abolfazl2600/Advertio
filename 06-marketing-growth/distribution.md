@@ -89,7 +89,7 @@ Crawled Listing:
 - Monetization Advertio روی آن فعال نیست.
 - User مستقیماً به Telegram account Advertiser Redirect می‌شود.
 
-Internal Chat، Review و Escrow برای Crawled Listing فعال نیستند.
+Internal Chat و Review برای Crawled Listing فعال نیستند.
 
 ## Future paid distribution for advertiser listings
 

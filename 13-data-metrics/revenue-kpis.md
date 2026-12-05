@@ -87,7 +87,6 @@ Source Coin uses / revenue streams:
 - Cargo ticket Verification
 - Future Premium accounts
 - Future Business Landing Page subscriptions
-- Future Escrow
 - Future Business / Enterprise products
 
 ## Revenue loops

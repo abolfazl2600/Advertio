@@ -142,7 +142,6 @@ See [Source Conflicts](./assumptions.md#source-conflicts).
 - Landing Pages برای کسب‌وکارها.
 - Premium Accounts.
 - Business Analytics + Enterprise Dashboard.
-- Escrow.
 - Partner APIs.
 - Business Verification.
 
