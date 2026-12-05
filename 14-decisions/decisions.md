@@ -561,6 +561,16 @@ The current behavior is described in [Current Implementation Status](../03-produ
 
 ---
 
+## DEC-014 — Advertio will not offer Escrow (2026-12-05)
+
+**Status:** Decided by the founder on 2026-12-05.
+
+Advertio will **not** provide an Escrow / payment-holding (پرداخت امانی) feature — not in the current version and not on the roadmap. All earlier mentions of Escrow as a future or Version 3.0 feature (monetization, pricing, premium/business platform, category rules and backoffice docs) are removed and superseded by this decision.
+
+Trust on Advertio is built through verification layers displayed on listings and support-mediated dispute resolution (see the Refund/Dispute policy task), not through holding users' funds. Advertio does not hold, custody or intermediate transaction funds between users.
+
+---
+
 # Open decisions not resolved here
 
 These are **not blockers for the core Listing Data Model** and remain separate product decisions:
