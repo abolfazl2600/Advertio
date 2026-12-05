@@ -2,6 +2,8 @@
 
 این فایل داده‌های Acquisition، CAC، Audience size و Market-entry metrics را از Source Document ثبت می‌کند. اعداد Market sizing و Scenario از Result واقعی Advertio تفکیک شده‌اند.
 
+> **بازبینی 2026-12-05:** اعداد Audience و Market sizing این فایل با منابع معتبر (Statistics Canada؛ داده مخاطب Telegram نوامبر 2026) اصلاح شدند. داده‌های واقعی کمپین و MVP دست‌نخورده‌اند. جزئیات و رفرنس‌ها: [Market Sizing](../02-market/market-sizing.md).
+
 ## Initial acquisition channels
 
 در Phase اول، Source کانال‌های اصلی Acquisition را این موارد می‌داند:
@@ -67,25 +69,25 @@ Source می‌گوید Audience اولیه احتمالاً Warm Audience بود
 
 ## Canada Telegram audience estimate
 
-Status: Source estimate
+Status: Corrected estimate (2026-12-05)
 
-- Telegram users in Canada: ~3,000,000
-- Estimated Persian-speaking Telegram users in Canada: ~400,000
+- Telegram users in Canada: ~5,000,000–6,000,000 (داده نوامبر 2026؛ MAU حدود 6.1M و دسترسی تبلیغاتی ~5.0M — پنل تجاری، برآورد)
+- Estimated Persian-speaking Telegram users in Canada: سقف واقع‌بینانه ~150,000–190,000 (سرشماری 2021: کل فارسی‌زبانان کانادا از نظر زبان مادری ~244,000 نفر؛ عدد قبلی ~400,000 از نظر جمعیتی ممکن نبود و اصلاح شد)
 - این جامعه فارسی‌زبان به‌عنوان نخستین Community هدف و مزیت ورود به Market مطرح شده است.
 
 ## Rental market sizing — Canada
 
-Status: Source estimate / market analysis
+Status: Corrected estimate (2026-12-05) — Statistics Canada
 
-| Metric | Source value |
+| Metric | Corrected value |
 |---|---:|
-| Canada population | ~40.5M |
-| Households | ~17.2M |
-| Renter households | ~33.5% |
-| Approx. renter households | ~5.8M |
-| Telegram penetration used in analysis | ~7.5% |
-| Telegram renter households | ~435K |
-| Estimated people represented | ~950K–1.05M |
+| Canada population | ~41.5M (برآورد 1 ژوئیه 2024) |
+| Households | 14.98M (سرشماری 2021) / ~16.6M (برآورد 2024) |
+| Renter households | 33.1% |
+| Approx. renter households | 4.95M (2021) / ~5.5M (2024) |
+| Telegram penetration used in analysis | ~13% (بازه 12 تا 15%) |
+| Telegram renter households | ~715K (بازه 650 تا 825K) |
+| Estimated people represented | ~1.6M |
 | Rentals.ca listings | 59,128 |
 | Listings under $2,000 | ~38,000 |
 | Share under $2,000 | 64.3% |
@@ -94,20 +96,21 @@ Source نتیجه می‌گیرد حدود دو سوم Rental supply بررسی�
 
 ## User-acquisition scenarios
 
-Status: Scenario / Not validated result
+Status: Corrected scenario (2026-12-05) / Not validated result
 
-| Scenario | Capture | MAU | Active Listings |
+سناریوهای قبلی (5%/7.5%/10% از کل 3M کاربر Telegram = ‏150K/225K/300K MAU) به دلیل عوض‌شدن مخرج محاسبه حذف شدند. سناریوهای اصلاح‌شده روی بازار تعریف‌شده (~715K خانوار مستأجر تلگرامی) بسته شده‌اند:
+
+| Scenario | Capture | Registered households | Monthly active seekers |
 |---|---:|---:|---:|
-| Pessimistic | 5% | ~150K | ~7–8K |
-| Realistic | 7.5% | ~225K | ~11K |
-| Optimistic | 10% | ~300K | ~15K |
+| محافظه‌کار (سال اول) | 1% | ~7,150 | ~180 |
+| واقع‌بینانه (سال دوم) | 3% | ~21,500 | ~540 |
+| خوش‌بینانه | 5% | ~35,750 | ~900 |
 
-Realistic scenario:
-- فرض Listing creation rate = 5% از MAU
+فرض قبلی Listing creation rate ‏(5% از MAU) حذف شد؛ عرضه (موجر) و تقاضا (مستأجر) باید جدا سایز شوند.
 
 ## General Jobs market sizing — Canada
 
-Status: Source estimate / market analysis
+Status: Source estimate, Telegram base corrected (2026-12-05)
 
 ### General-job share
 - Job Bank: 12,578 General از 63,119 = 19.9%
@@ -115,10 +118,10 @@ Status: Source estimate / market analysis
 - Average General share used by Source: ~18%
 
 ### Audience calculation
-- Telegram users in Canada: ~3,000,000
+- Telegram users in Canada: ~5,500,000 (نقطه میانی بازه اصلاح‌شده 5 تا 6M)
 - Job-seeker ratio: 3.6%
-- 3,000,000 × 3.6% = ~108,000 job seekers
-- 108,000 × 18% = ~19,400 General Jobs users
+- 5,500,000 × 3.6% = ~198,000 job seekers
+- 198,000 × 18% = ~35,600 General Jobs users
 
 ## Existing community validation
 
