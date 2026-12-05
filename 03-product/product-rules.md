@@ -114,7 +114,6 @@ Other Categories:
 - User redirected to Telegram advertiser
 - Internal Chat disabled
 - Review disabled
-- Escrow disabled
 - If owner joins Advertio:
   - new crawled listings from that User stop
   - User must post directly
@@ -133,7 +132,6 @@ All service prices are dynamically configurable by Admin:
 - Early Access
 - Boost
 - Extend
-- Escrow
 - other services
 
 Pricing factors:
@@ -157,7 +155,6 @@ Future:
 - AI
 - Multi-language
 - WhatsApp
-- Escrow
 - Business Platform
 
 Version conflicts for Verification are documented in [Verification](./verification.md).

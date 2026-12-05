@@ -115,7 +115,7 @@ The repository's top-level product documents are useful as design history, but s
 | Reviews, ratings, deals count and reputation badges | Not confirmed as implemented; current phone/identity trust indicators are not a ratings system. |
 | Verification | Phone verification and paid document/video Identity Verification are current. National ID, GPS, social, financial and cargo-ticket verification are not confirmed. |
 | Referral/coin rewards, gift codes and promotional acquisition | Historical proposals/examples; not confirmed as current reward programs. |
-| Premium accounts, escrow, business landing pages, partner APIs and enterprise dashboards | Future/business-platform concepts; not current shipped features. |
+| Premium accounts, business landing pages, partner APIs and enterprise dashboards | Future/business-platform concepts; not current shipped features. |
 | AI search, price suggestion, listing-quality assistance, question generation and translation | Proposed future capabilities; no AI/semantic search is confirmed. |
 | Email and WhatsApp notifications | Not confirmed as active channels; current documented notification and conversation delivery uses Telegram. |
 | Payment examples from old specs (10 Coins = $1, sample bundles, USDT/Ton, PayPal or country-specific transfers) | Do not treat as live price/provider configuration. Current coin packs, prices and manual methods are server/configuration-driven; the reviewed Web payment rails are Telegram Stars in Telegram, Stripe when configured in a browser, and configured manual review. |

@@ -70,7 +70,6 @@ Canonical crawled-listing rules include:
 - contact redirects to Telegram advertiser;
 - no internal chat;
 - no review;
-- no escrow.
 
 Crawler supply exists for cold-start and must not be presented as native user supply.
 

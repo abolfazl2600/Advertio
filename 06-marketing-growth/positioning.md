@@ -121,6 +121,5 @@ Persian-speaking Telegram community in Canada به‌عنوان Initial entry co
 - Human Matching
 - Business Platform
 - Premium Accounts
-- Escrow
 
 این تفکیک باید در Marketing messaging حفظ شود تا Future feature به‌عنوان Current capability معرفی نشود.

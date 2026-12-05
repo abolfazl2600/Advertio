@@ -7,7 +7,6 @@
 - Boost
 - Extend / Renew
 - Urgent
-- Escrow
 - سایر خدمات پولی
 
 Source تصریح می‌کند اعداد قیمت‌گذاری ذکرشده در سند **نمونه** هستند و قیمت نهایی باید بر اساس این عوامل تعیین یا بازنگری شود:
@@ -119,7 +118,6 @@ Source برای افراد احرازشده **20% کاهش قیمت Coin Package
 Source برای موارد زیر قیمت نهایی مشخص نمی‌کند:
 - Urgent
 - Premium Account
-- Escrow
 - Business Landing Page subscription / plans
 - Targeted promotion negotiated with Admin
 - Bank-account verification reward amount

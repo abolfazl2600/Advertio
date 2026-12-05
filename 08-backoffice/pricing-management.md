@@ -8,7 +8,6 @@ Pricing Policy در Source صراحتاً Dynamic و Admin-configurable تعری
 - Early Access
 - Boost
 - Extend
-- Escrow
 - سایر خدمات
 
 عوامل تعیین قیمت:
@@ -112,10 +111,3 @@ Coin Package برای Verified users:
 
 Dynamic configurability در Admin Panel هم‌اکنون به‌عنوان Policy عمومی ذکر شده، اما «dynamic pricing» پیشرفته نیز به‌عنوان Future optimization آمده است؛ Source الگوریتم آن را تعریف نکرده است.
 
-## Escrow
-
-Pricing Policy نام Escrow را در Serviceهای قابل قیمت‌گذاری می‌آورد، اما Roadmap آن را در Version 3.0 قرار می‌دهد.
-
-بنابراین:
-- Price configurability برای Escrow یک Requirement آینده محسوب می‌شود.
-- Escrow Current feature فرض نشده است.

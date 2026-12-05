@@ -23,7 +23,6 @@ The canonical product rules explicitly define crawled listings as:
 - contact redirected to the Telegram advertiser;
 - internal chat disabled;
 - review disabled;
-- escrow disabled.
 
 This is consistent with the current free Telegram-contact UI.
 

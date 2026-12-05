@@ -90,7 +90,7 @@ Do not describe these as currently implemented based on the reviewed changes alo
 - Multiple active Cargo listings per traveller or multiple active Jobs listings per employer.
 - Travel-date-based Cargo lifecycle expiration, Jobs Filled status, external job application links/email or Jobs-specific backoffice scam signals.
 - Broadcast scheduling, rich media, message recall/edit and click/open attribution.
-- WhatsApp or email notifications, AI search, escrow or enterprise dashboards.
+- WhatsApp or email notifications, AI search or enterprise dashboards.
 - Production deployment of the code described above.
 
 ## Source commits

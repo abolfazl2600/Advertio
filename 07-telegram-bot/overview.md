@@ -112,7 +112,7 @@ Telegram Crawler:
 - به‌صورت Service مستقل داده Structured را از طریق API به Advertio می‌دهد.
 - Crawled Listings رایگان هستند و Monetization Advertio روی آن‌ها فعال نیست.
 - User برای Contact مستقیماً به Telegram account آگهی‌دهنده Redirect می‌شود.
-- Chat داخلی، Review، Escrow و سایر Featureهای اختصاصی Advertio برای Crawled Listings فعال نیست.
+- Chat داخلی، Review و سایر Featureهای اختصاصی Advertio برای Crawled Listings فعال نیست.
 
 اگر صاحب Crawled Listing به Advertio join کند:
 - Listingهای جدید او دیگر نباید خودکار Crawl و ثبت شوند.

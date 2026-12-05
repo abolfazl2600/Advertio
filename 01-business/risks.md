@@ -66,7 +66,7 @@ Cold Start با Crawled Supply حل می‌شود، اما Crawled Listings:
 
 - Monetized نیستند.
 - User را مستقیم به Telegram advertiser Redirect می‌کنند.
-- Chat، Review، Escrow و سایر قابلیت‌های Core Advertio را ندارند.
+- Chat، Review و سایر قابلیت‌های Core Advertio را ندارند.
 
 بنابراین رشد Revenue و Trust Experience به افزایش سهم User-generated Listings وابسته است.
 

@@ -62,7 +62,6 @@ Source معیارهای دقیق Quality، Score threshold، Reject reason یا 
 - Monetization Advertio فعال نیست.
 - Internal Chat فعال نیست.
 - Review فعال نیست.
-- Escrow فعال نیست.
 - User مستقیماً به Telegram account Advertiser Redirect می‌شود.
 
 اگر Advertiser به Advertio join کند:

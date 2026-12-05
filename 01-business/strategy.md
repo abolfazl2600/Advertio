@@ -60,7 +60,7 @@ Business rules ثبت‌شده برای Crawled Listings:
 - Crawled Listings رایگان منتشر می‌شوند و مشمول Monetization Advertio نیستند.
 - پیش از ورود، چند مرحله Processing و Quality Control انجام می‌شود و فقط Listingهای مجاز منتشر می‌شوند.
 - User مستقیماً به Telegram account آگهی‌دهنده Redirect می‌شود.
-- Chat داخلی، Review، Escrow و سایر قابلیت‌های اختصاصی Advertio برای Crawled Listing فعال نیست.
+- Chat داخلی، Review و سایر قابلیت‌های اختصاصی Advertio برای Crawled Listing فعال نیست.
 - وقتی User به Advertio join کند، Crawled Listingهای جدید او دیگر نباید خودکار ثبت شوند.
 - بعد از join، خود User باید Listing ثبت کند.
 - Listingهای Crawl شده قبلی می‌توانند به‌عنوان History نمایش داده شوند.
@@ -116,6 +116,6 @@ Version 2.5 نیز Germany + Italy، WhatsApp Integration، Passenger Cargo و H
 
 ### Future
 
-Version 3.0 جهت تنوع درآمد از کاربران Professional / Business شامل Landing Pages، Premium Accounts، Business Analytics / Enterprise Dashboard، Escrow، Partner APIs و Business Verification تعریف شده است.
+Version 3.0 جهت تنوع درآمد از کاربران Professional / Business شامل Landing Pages، Premium Accounts، Business Analytics / Enterprise Dashboard، Partner APIs و Business Verification تعریف شده است.
 
 جزئیات مدل درآمد Landing Page در [Business Model](./business-model.md) آمده است.

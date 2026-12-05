@@ -10,7 +10,7 @@
 
 ## Pricing Policy
 
-تمام هزینه‌های سرویس‌ها مانند **Early Access، Boost، Extend، Escrow و سایر خدمات** باید از Admin Panel قابل تنظیم و Dynamic باشند.
+تمام هزینه‌های سرویس‌ها مانند **Early Access، Boost، Extend و سایر خدمات** باید از Admin Panel قابل تنظیم و Dynamic باشند.
 
 Source Document صریحاً می‌گوید اعداد ذکرشده نمونه‌اند و قیمت نهایی می‌تواند بر اساس این عوامل تغییر کند:
 
@@ -354,4 +354,3 @@ Service delivery can be via External Partner، SaaS Landing Page Builder یا In
 - Premium Account برای دریافت گروهی Coins / Benefits.
 - Other Categories.
 - Better Seller Dashboard.
-- Escrow در Business Platform.

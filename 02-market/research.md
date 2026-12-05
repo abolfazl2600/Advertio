@@ -22,7 +22,7 @@ Crawler در Source فقط یک راهکار **Cold Start / Initial Supply** ا�
 - رایگان منتشر می‌شوند.
 - مشمول Monetization Advertio نیستند.
 - به حساب Telegram آگهی‌دهنده Redirect می‌شوند.
-- Chat داخلی، Review، Escrow و قابلیت‌های اختصاصی Advertio برای آن‌ها فعال نیست.
+- Chat داخلی، Review و قابلیت‌های اختصاصی Advertio برای آن‌ها فعال نیست.
 - قبل از ورود باید Quality Control شوند.
 
 Rule مهم:

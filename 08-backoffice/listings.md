@@ -171,6 +171,6 @@ Source این Ranking را «بر اساس تاریخ با اولویت بالا
 Crawler فقط برای Cold Start است:
 - Crawled Listing رایگان است و Monetization Advertio روی آن فعال نیست.
 - User به Telegram account آگهی‌دهنده Redirect می‌شود.
-- Chat داخلی، Review، Escrow و قابلیت‌های اختصاصی Advertio برای Crawled Listing فعال نیست.
+- Chat داخلی، Review و قابلیت‌های اختصاصی Advertio برای Crawled Listing فعال نیست.
 - اگر صاحب Listing به Advertio join کند، Listingهای جدید Crawled آن User دیگر نباید خودکار ثبت شوند.
 - Listingهای قبلی Crawled می‌توانند به‌عنوان History نمایش داده شوند.
