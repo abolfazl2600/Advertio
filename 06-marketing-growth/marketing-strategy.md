@@ -132,7 +132,6 @@ Version 3.0:
 - Enterprise Dashboard
 - Partner APIs
 - Business Verification
-- Escrow
 
 این موارد Current growth capability فرض نشده‌اند.
 
