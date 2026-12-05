@@ -346,7 +346,7 @@ The older implementation history contains several capabilities that were not cal
 | Reviews, ratings, deals count and reputation badges | Not implemented as profile/review screens. Current phone/identity trust indicators are separate and do not imply a ratings/reviews system. |
 | National ID, GPS, social, financial or cargo-ticket verification | Not confirmed as current verification flows. The implemented trust levels documented here are phone verification and paid document-plus-challenge-video Identity Verification. |
 | Referral rewards, promo/gift codes, social-proof coin rewards | Historical monetization/growth proposals; not confirmed as implemented reward programs in the reviewed current code. |
-| Premium accounts, escrow, business landing pages, partner APIs and enterprise dashboards | Future/business-platform concepts, not current shipped Advertio features. |
+| Premium accounts, business landing pages, partner APIs and enterprise dashboards | Future/business-platform concepts, not current shipped Advertio features. |
 | AI search, AI price suggestions, listing-quality assistant and AI translation | Proposed roadmap capabilities; no current AI/semantic search implementation is confirmed. |
 | Email and WhatsApp notifications | Not confirmed as active delivery channels. The documented current alert, messaging and broadcast paths use Telegram. |
 | Services, Social, Human Connections and Peer Exchange | Category design/reference data must not be mistaken for a live Web journey. The only registered live Web journeys are Housing, Cargo and Jobs. |
@@ -365,7 +365,7 @@ See [Implementation history and legacy-spec reconciliation](./implementation-his
 - AI/semantic search, AI price suggestion, AI listing-quality assistance, AI translation and AI question generation.
 - Full Web Saved Filters; the current saved-search workflow is the Telegram bot wizard.
 - A canonical source-defined Early Access timeline, the full legacy ranking formula, Urgent action, advertiser-facing daily/weekly performance reports, referral rewards and promo/gift-code programs are not confirmed as shipped.
-- Premium accounts, escrow, business landing pages, partner APIs, enterprise dashboards, automated paid-acquisition integrations, email notifications and WhatsApp notifications.
+- Premium accounts, business landing pages, partner APIs, enterprise dashboards, automated paid-acquisition integrations, email notifications and WhatsApp notifications.
 - National ID, GPS, social-media, financial and cargo-ticket verification flows.
 - A complete Backoffice category/schema CRUD editor is not confirmed; current code evidence supports backend category schemas/reference data and a policy/pricing UI, not a full category-definition management interface.
 - Production deployment of latest GitLab `master` is not verified by this catalogue.
